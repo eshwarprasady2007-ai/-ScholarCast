@@ -1,0 +1,6 @@
+{
+  "name": "ScholarCast — Student Performance Predictor",
+  "description": "Interactive academic performance predictor, sensitivity simulator, and cohort risk analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
